@@ -1,4 +1,4 @@
-1# Credit Card Fraud Detection System
+# Credit Card Fraud Detection System
 
 A machine learning application built with Python to detect fraudulent financial transactions from highly imbalanced datasets using a Random Forest Classifier.
 
